@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poreflux"
+version = "0.1.0"
+description = "Conditional diffusion for nanopore current simulation"
+requires-python = ">=3.12"
+readme = "README.md"
+license = "MIT"
+dependencies = ["numpy>=1.26", "PyYAML>=6", "h5py>=3.10", "pyarrow>=14", "scipy>=1.11"]
+
+[project.optional-dependencies]
+training = ["torch>=2.2"]
+logging = ["tensorboard"]
+nanopore = ["pod5", "pyslow5", "pysam", "ont-remora"]
+evaluation = ["edlib", "matplotlib"]
+plots = ["matplotlib"]
+dev = ["pytest>=8", "ruff"]
+
+[project.scripts]
+poreflux = "poreflux.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
