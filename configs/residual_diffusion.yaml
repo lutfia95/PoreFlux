@@ -1,0 +1,16 @@
+dataset: data/processed/hg002
+split: data/splits/hg002/split.json
+output: models/hg002
+k: 5
+window: 8192
+width: 64
+embedding: 128
+steps: 1000
+schedule: cosine
+batch: 4
+iterations: 10000
+interval: 100
+device: cuda
+bf16: true
+depth: 3
+bottleneck_blocks: 7

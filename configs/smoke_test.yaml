@@ -1,0 +1,13 @@
+dataset: data/processed/hg002
+split: data/splits/hg002/split.json
+output: models/smoke
+k: 3
+width: 16
+embedding: 16
+window: 256
+steps: 16
+iterations: 4
+batch: 2
+interval: 2
+ema: 0.9
+device: cpu

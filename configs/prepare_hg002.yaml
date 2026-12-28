@@ -1,0 +1,6 @@
+reads: data/raw/hg002/pod5
+bam: data/basecalls/hg002.bam
+reference: data/references/hg002v1.1.fasta
+levels: data/pore_models/chemistry_matched_levels.txt
+min_mapq: 20
+shard_size: 128

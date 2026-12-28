@@ -1,0 +1,13 @@
+name: poreflux
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - scipy
+  - h5py
+  - pyarrow
+  - pyyaml
+  - matplotlib
+  - pytest
+  - samtools
